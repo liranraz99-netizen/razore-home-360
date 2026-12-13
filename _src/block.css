@@ -127,3 +127,5 @@
  .rz360-cmp td>span:last-child{display:block}
  .rz360-mk{margin:2px 0 0}
 }
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
