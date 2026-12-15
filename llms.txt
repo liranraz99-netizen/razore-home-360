@@ -10,6 +10,7 @@
 ## עמודים עיקריים
 
 - [איך בונים צוות יועצים לפרויקט בנייה: מפה לפי שלבים](https://liranraz99-netizen.github.io/razore-home-360/consultants-team-guide.html)
+- [שיפוץ דירה בבניין מגורים: מפת הנושאים הסביבתיים שכדאי לבדוק מראש](https://liranraz99-netizen.github.io/razore-home-360/renovation-environment-map.html)
 
 
 ## מידע נוסף
