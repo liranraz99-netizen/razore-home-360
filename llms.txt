@@ -5,14 +5,14 @@
 האתר שייך לקבוצת רזאור · ויטל הררי (רזאור הנדסה וייעוץ בע״מ). הליווי המקצועי בהובלת ד״ר לירן רז.
 טלפון: 03-6022210 · דוא״ל: info@razore.co.il
 
-- [דף הבית](https://liranraz99-netizen.github.io/razore-home-360/)
+- [דף הבית](https://razore360.com/)
 
 ## עמודים עיקריים
 
-- [איך בונים צוות יועצים לפרויקט בנייה: מפה לפי שלבים](https://liranraz99-netizen.github.io/razore-home-360/consultants-team-guide.html)
-- [שיפוץ דירה בבניין מגורים: מפת הנושאים הסביבתיים שכדאי לבדוק מראש](https://liranraz99-netizen.github.io/razore-home-360/renovation-environment-map.html)
+- [איך בונים צוות יועצים לפרויקט בנייה: מפה לפי שלבים](https://razore360.com/consultants-team-guide.html)
+- [שיפוץ דירה בבניין מגורים: מפת הנושאים הסביבתיים שכדאי לבדוק מראש](https://razore360.com/renovation-environment-map.html)
 
 
 ## מידע נוסף
 
-- [מפת האתר](https://liranraz99-netizen.github.io/razore-home-360/sitemap.xml)
+- [מפת האתר](https://razore360.com/sitemap.xml)
